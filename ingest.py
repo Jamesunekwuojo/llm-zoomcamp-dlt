@@ -100,7 +100,7 @@ def run_logfire_pipeline():
     pipeline = dlt.pipeline(
         pipeline_name="logfire_pipeline",
         destination="duckdb",
-        dataset_name="logfire_data"
+        dataset_name="agent_traces"
     )
     
     # Run the pipeline
